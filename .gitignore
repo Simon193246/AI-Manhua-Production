@@ -1,0 +1,35 @@
+# OS files
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.user
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Large files (videos, images)
+*.mp4
+*.mov
+*.avi
+*.psd
+*.tiff
+
+# Keep sample images
+!assets/images/characters/*.jpg
+!assets/images/characters/*.png
+!assets/images/scenes/*.jpg
+!assets/images/scenes/*.png
+
+# Keep demo video placeholder
+!assets/demo/*.md
